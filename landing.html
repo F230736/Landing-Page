@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoCare Pro — Premium Car Service</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing-style.css">
+<base target="_blank">
+</head>
+<body>
+  <!-- Background Effects -->
+  <div class="bg-mesh"></div>
+  <div class="noise-overlay"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <a href="#" class="nav-logo">
+      <i class="fas fa-car-side"></i> AutoCare<span>Pro</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta"><i class="fas fa-calendar-check"></i> Book Now</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <div class="container">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-wrapper">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-star"></i> Trusted by 10,000+ Car Owners
+          </div>
+          <h1>Premium Car Care <span class="gradient-text">Delivered</span></h1>
+          <p class="hero-sub">Expert maintenance, repairs, and detailing — right at your doorstep. We treat your car like it's our own.</p>
+          <div class="hero-cta">
+            <a href="#services" class="btn btn-primary">
+              <i class="fas fa-wrench"></i> Our Services
+            </a>
+            <a href="#pricing" class="btn btn-secondary">
+              <i class="fas fa-tag"></i> View Pricing
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="num">15+</span>
+              <span class="label">Years Experience</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">50k+</span>
+              <span class="label">Cars Serviced</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">4.9</span>
+              <span class="label">Avg Rating</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">24/7</span>
+              <span class="label">Support</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image-wrapper reveal">
+          <div class="hero-image-frame">
+            <div class="hero-image-glow"></div>
+            <div class="hero-image">
+              <img src="service.jpg" alt="Car Service" />
+            </div>
+          </div>
+          <div class="hero-floating-card card-1">
+            <i class="fas fa-shield-alt"></i>
+            <span>Warranty Protected</span>
+          </div>
+          <div class="hero-floating-card card-2">
+            <i class="fas fa-clock"></i>
+            <span>Same Day Service</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ===== BRANDS TRUST ===== -->
+    <section class="brands-section reveal">
+      <p class="brands-label">Trusted by leading brands</p>
+      <div class="brands-row">
+        <span><i class="fas fa-car"></i> Toyota</span>
+        <span><i class="fas fa-car"></i> Honda</span>
+        <span><i class="fas fa-car"></i> BMW</span>
+        <span><i class="fas fa-car"></i> Mercedes</span>
+        <span><i class="fas fa-car"></i> Audi</span>
+        <span><i class="fas fa-car"></i> Tesla</span>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services-section" id="services">
+      <div class="section-header reveal">
+        <span class="section-number">01</span>
+        <h2 class="section-title"><i class="fas fa-tools"></i> Our Services</h2>
+      </div>
+      <p class="section-sub reveal">Everything your car needs, all in one place. From routine maintenance to major repairs.</p>
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <i class="fas fa-oil-can"></i>
+          </div>
+          <h3>Oil Change</h3>
+          <p>High-quality synthetic oil and filter replacement to keep your engine running smooth.</p>
+          <span class="service-price">From PKR 800</span>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <i class="fas fa-car-battery"></i>
+          </div>
+          <h3>Battery Service</h3>
+          <p>Testing, replacement, and installation with top-brand batteries and warranty included.</p>
+          <span class="service-price">From PKR 1,000</span>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">
+            <i class="fas fa-tire"></i>
+          </div>
+          <h3>Tire Services</h3>
+          <p>Rotation, balancing, alignment, and replacement with premium tire brands.</p>
+          <span class="service-price">From PKR 1,500</span>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-icon">
+            <i class="fas fa-snowflake"></i>
+          </div>
+          <h3>AC Repair</h3>
+          <p>Complete AC system diagnostics, recharge, and repair for optimal cooling.</p>
+          <span class="service-price">From PKR 2,000</span>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-icon">
+            <i class="fas fa-brake-warning"></i>
+          </div>
+          <h3>Brake Service</h3>
+          <p>Pad replacement, rotor resurfacing, and full brake system inspection.</p>
+          <span class="service-price">From PKR 2,500</span>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-icon">
+            <i class="fas fa-sparkles"></i>
+          </div>
+          <h3>Full Detailing</h3>
+          <p>Interior deep clean, exterior polish, wax, and ceramic coating protection.</p>
+          <span class="service-price">From PKR 10,000</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section class="why-section reveal">
+      <div class="why-grid">
+        <div class="why-left">
+          <span class="section-number">02</span>
+          <h2>Why Car Owners <span class="gradient-text">Trust Us</span></h2>
+          <p>We combine certified expertise, transparent pricing, and genuine parts to deliver service that exceeds expectations every time.</p>
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+        <div class="why-right">
+          <div class="why-card">
+            <i class="fas fa-user-tie"></i>
+            <h4>Certified Mechanics</h4>
+            <p>ASE-certified technicians with 10+ years experience</p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-hand-holding-usd"></i>
+            <h4>Upfront Pricing</h4>
+            <p>No hidden fees. Quote before we start any work.</p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-award"></i>
+            <h4>Genuine Parts</h4>
+            <p>OEM and top-tier aftermarket parts with warranty</p>
+          </div>
+          <div class="why-card">
+            <i class="fas fa-shuttle-van"></i>
+            <h4>Free Pickup</h4>
+            <p>We pick up and drop off your car at your location</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing-section" id="pricing">
+      <div class="section-header reveal">
+        <span class="section-number">03</span>
+        <h2 class="section-title"><i class="fas fa-tags"></i> Service Packages</h2>
+      </div>
+      <p class="section-sub reveal">Choose the plan that fits your needs. All plans include free pickup and drop-off.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-header">
+            <h3>Basic Care</h3>
+            <span class="price">PKR 5000<span>/visit</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Oil & Filter Change</li>
+            <li><i class="fas fa-check"></i> Tire Pressure Check</li>
+            <li><i class="fas fa-check"></i> Brake Inspection</li>
+            <li><i class="fas fa-check"></i> Fluid Top-Off</li>
+            <li class="disabled"><i class="fas fa-times"></i> AC Service</li>
+            <li class="disabled"><i class="fas fa-times"></i> Full Detailing</li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Get Started</a>
+        </div>
+        <div class="pricing-card popular reveal reveal-delay-2">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Full Service</h3>
+            <span class="price">PKR 12,000<span>/visit</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Basic</li>
+            <li><i class="fas fa-check"></i> AC System Service</li>
+            <li><i class="fas fa-check"></i> Battery Test & Clean</li>
+            <li><i class="fas fa-check"></i> Tire Rotation</li>
+            <li><i class="fas fa-check"></i> Exterior Wash & Wax</li>
+            <li class="disabled"><i class="fas fa-times"></i> Interior Deep Clean</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+        </div>
+        <div class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-header">
+            <h3>Premium Care</h3>
+            <span class="price">PKR 30,000<span>/visit</span></span>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Everything in Full</li>
+            <li><i class="fas fa-check"></i> Interior Deep Clean</li>
+            <li><i class="fas fa-check"></i> Ceramic Coating</li>
+            <li><i class="fas fa-check"></i> Engine Bay Detail</li>
+            <li><i class="fas fa-check"></i> Paint Correction</li>
+            <li><i class="fas fa-check"></i> 6-Month Warranty</li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="section-header reveal">
+        <span class="section-number">04</span>
+        <h2 class="section-title"><i class="fas fa-comments"></i> Customer Reviews</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"AutoCare Pro saved my road trip! They fixed my AC in under 2 hours and the pricing was completely transparent. Highly recommend!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SM</div>
+            <div>
+              <span class="author-name">Sarah Ali</span>
+              <span class="author-car">Toyota Corolla Owner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"The Premium detailing package made my 5-year-old BMW look brand new. The ceramic coating is worth every penny."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <span class="author-name">Bilal Zafar</span>
+              <span class="author-car">BMW 3 Series Owner</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>"Free pickup and drop-off is a game changer. I didn't have to take a day off work. Professional service from start to finish."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div>
+              <span class="author-name">Azfar Khan</span>
+              <span class="author-car">Honda Civic Owner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA / CONTACT ===== -->
+    <section class="cta-section" id="contact">
+      <div class="cta-content reveal">
+        <h2>Ready to Give Your Car the <span class="gradient-text">Care It Deserves?</span></h2>
+        <p>Book your first service today and get <strong>20% off</strong> your first visit. No hidden fees, no surprises.</p>
+        <div class="cta-buttons">
+          <a href="tel:+1234567890" class="btn btn-primary">
+            <i class="fas fa-phone"></i> Call (123) 456-7890
+          </a>
+          <a href="mailto:book@autocarepro.com" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i> Email Us
+          </a>
+        </div>
+        <div class="cta-info">
+          <span><i class="fas fa-map-marker-alt"></i> 123 Auto Lane, Motor City</span>
+          <span><i class="fas fa-clock"></i> Mon–Sat: 8AM – 8PM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <i class="fas fa-car-side"></i> AutoCare<span>Pro</span>
+          </a>
+          <p>Premium car care delivered with expertise, transparency, and genuine parts.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <a href="#services">Oil Change</a>
+          <a href="#services">Brake Service</a>
+          <a href="#services">AC Repair</a>
+          <a href="#services">Full Detailing</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Warranty</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><i class="far fa-copyright"></i> 2026 AutoCare Pro. All rights reserved.</span>
+        <span class="footer-status"><i class="fas fa-circle"></i> Open Now — Accepting Bookings</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Cursor glow effect
+    const cursorGlow = document.getElementById('cursorGlow');
+    let mouseX = 0, mouseY = 0;
+    let glowX = 0, glowY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      mouseX = e.clientX;
+      mouseY = e.clientY;
+      cursorGlow.style.opacity = '1';
+    });
+
+    document.addEventListener('mouseleave', () => {
+      cursorGlow.style.opacity = '0';
+    });
+
+    function animateGlow() {
+      glowX += (mouseX - glowX) * 0.08;
+      glowY += (mouseY - glowY) * 0.08;
+      cursorGlow.style.left = glowX + 'px';
+      cursorGlow.style.top = glowY + 'px';
+      requestAnimationFrame(animateGlow);
+    }
+    animateGlow();
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('active');
+      navLinks.classList.toggle('mobile-open');
+      document.body.style.overflow = navLinks.classList.contains('mobile-open') ? 'hidden' : '';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('active');
+        navLinks.classList.remove('mobile-open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Scroll reveal animation
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -60px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
